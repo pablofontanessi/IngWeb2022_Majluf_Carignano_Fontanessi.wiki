@@ -11,15 +11,21 @@ En el sitio, habría un chat donde los alumnos de la academia pueden mantener co
 
 ## Feedback grupo 3:
 Positivo:
-
+* Buena homepage
 Negativo:
-* Inconveniente: no pudimos probar la web sin tener cuenta creada
+* Inconveniente: no pudimos probar la web sin tener cuenta creada. Ademas, no permite registrarse. Nos dice mail invalido cuando lo es.
+
+## Feedback grupo 4:
+**Positivo:**
+* Buena idea y ademas necesaria en estos dias.
+**Negativo:**
+* Link no funciona
 
 ## Feedback grupo 5:
 **Positivo:**
-
+* Intuitivo, no cuesta realizar lo que quiero hacer
 **Negativo:**
-* Inconveniente: no ingresa el link
+* No cargan las imagenes y me deja registrar.
 
 ## Feedback grupo 6:
 **Positivo:** 
@@ -39,6 +45,9 @@ Negativo:
 1. Grupo 6
 
 1. Grupo 7
+
+1. Grupo 5
+
 
 
 
