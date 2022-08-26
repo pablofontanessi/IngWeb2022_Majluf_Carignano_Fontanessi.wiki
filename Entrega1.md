@@ -75,18 +75,17 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 
 ## Perfil de usuarios:
 
-* Karen, 25 años, profesora de inglés:
+### Profesora de inglés:
 
-Trabaja como maestra en un secundario, generalmente tiene problemas para encontrar ejercicios más didácticos para enseñar en sus clases. Le encanta seguir mejorando su vocabulario e inglés.
-Le gustaría en su tiempo libre seguir enseñando inglés.
+* Karen, 25 años, Trabaja como maestra en un secundario, generalmente tiene problemas para encontrar ejercicios más didácticos para enseñar en sus clases. Le encanta seguir mejorando su vocabulario e inglés. Le gustaría en su tiempo libre seguir enseñando inglés.
 
-* Ignacio, 9 años, estudiante de primaria:
+### Estudiante de primaria:
 
-Le gustan los juegos online, por lo que no le molesta estar frente a la PC para aprender cosas nuevas. Necesita ejercicios de apoyo para poder aprobar inglés en su escuela. En su tiempo libre le gusta escuchar canciones en inglés.
+* Ignacio, 9 años, Le gustan los juegos online, por lo que no le molesta estar frente a la PC para aprender cosas nuevas. Necesita ejercicios de apoyo para poder aprobar inglés en su escuela. En su tiempo libre le gusta escuchar canciones en inglés.
 
-* Miranda, 29 años, trabaja en IT:
+### Trabaja en IT:
 
-Trabaja en recursos humanos para una empresa internacional, por lo que el inglés es el idioma que necesita desarrollar como segunda lengua. No cuenta con demasiado tiempo libre, cuando los tiene, prefiere salir de la PC. 
+* Miranda, 29 años, Trabaja en recursos humanos para una empresa internacional, por lo que el inglés es el idioma que necesita desarrollar como segunda lengua. No cuenta con demasiado tiempo libre, cuando los tiene, prefiere salir de la PC. 
 
 
 # 4) Escenarios de uso
