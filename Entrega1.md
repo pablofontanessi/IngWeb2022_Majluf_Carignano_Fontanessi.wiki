@@ -58,7 +58,7 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 * Es muy original, tiene el concepto de aprender de una manera divertida.
 * Permite conocer gente de otros lugares y culturas.
 
-**Desventajas: **
+## Desventajas:
 * Para conseguir un buen nivel de idioma se requiere de métodos complementarios a parte del uso de esta herramienta.
 * La app no comprende toda la normativa de la lengua.
 * Algunas funciones premium no son tan relevantes a la hora de aprender un nuevo idioma.
