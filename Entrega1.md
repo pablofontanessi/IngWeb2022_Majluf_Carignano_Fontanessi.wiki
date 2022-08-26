@@ -33,23 +33,14 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 
 **Ventajas:**
 * Tiene una gran cantidad de vocabulario útil
-* La app tiene literalmente miles de palabras útiles con su pronunciación para que puedas aprender. 
-* Muchas de estas frases son colocaciones que harán que tu inglés se escuche mucho más natural.
-
-**Tiene práctica de pronunciación**
-* Puedes utilizar la app para mejorar tu pronunciación al momento. 
-* El software de la app es capaz de reconocer como pronuncias cada palabra para evaluar si lo estás haciendo bien o si debes mejorar.
-
-**La versión gratuita ofrece mucho**
-* La versión gratuita de Memrise es excelente. A diferencia de otras apps que también tienen membresía paga, Memrise te ofrece suficiente material para lograr su propósito sin que tengas que gastar un centavo. 
-* Aún si quieres pagar la membresía premium, el precio es bastante accesible.
+* La app tiene palabras útiles con su pronunciación para aprender. 
+* Muchas frases son colocaciones que harán que el inglés se escuche mucho más natural.
 
 **Desventajas:**
 * No provee suficiente contexto
 * A pesar que la app ofrece mucho vocabulario nuevo, la mayoría de las veces éste no está acompañado de un contexto adecuado para que el aprender dicho vocabulario sea memorable.
 
-**Se basa en repetición**
-* En la misma línea del punto anterior, el vocabulario se basa más en memorizar una traducción en vez de utilizarlo en situaciones de la vida real. Esto no es beneficioso para el aprendizaje ya que el cerebro memoriza nuevo vocabulario cuando se encuentra en el contexto adecuado mucho más fácilmente que repitiendo la traducción del mismo.
+*Se basa en repetición Esto no es beneficioso para el aprendizaje ya que el cerebro memoriza nuevo vocabulario cuando se encuentra en el contexto adecuado mucho más fácilmente que repitiendo la traducción del mismo.*
 
 ### Hellotalk:
 
