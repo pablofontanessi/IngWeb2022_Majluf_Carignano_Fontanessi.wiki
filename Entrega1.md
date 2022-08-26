@@ -22,9 +22,11 @@ Casi todas las personas que han probado aprender cualquier idioma utilizando la 
 
 **Desventajas:**
 * Sistema de traducción
+
 Este método al igual que los otros sistemas de aprendizaje es bastante repetitivo y puede generar cansancio entre los clientes y usuarios. Cuando dispones aprender un idioma desde cero, en el cual no posees ningún conocimiento es bastante molesto tener que traducir todo lo que se te coloca en la pantalla.
 
 * Método generalizado
+
 Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de aprendizaje de los usuarios. Todo el sistema es lineal, genérico y repetitivo.
 
 ### Memrise:
