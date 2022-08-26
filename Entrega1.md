@@ -1,56 +1,62 @@
-1) Justificacion:
+# 1) Justificacion:
+
 Se trata de un sitio web enfocado en el aprendizaje de Inglés. Donde va a haber secciones en las que los docentes dejen material para que los alumnos puedan practicar, otra con audios para ejercitar la escucha, otra para practicar la pronunciación, otra con vocabulario, etc. En el sitio, habría un chat donde los alumnos de la academia pueden mantener conversaciones en Inglés o simplemente hablar de lo que sea.
 Se espera que la gente interesada en aprender la lengua inglesa nos elija frente a otras aplicaciones, la motivación que tenemos es que cada vez más se necesita saber inglés y creemos que es un buen momento para facilitar este tipo de aprendizaje.
 
-2) Alternativas app/webs: 
-ONLINE
-Duolingo: 
+# 2) Alternativas app/webs: 
+## ONLINE
+### Duolingo: 
 
-Ventajas:
-Método virtual
-Entrar al sistema y educarse, aprendiendo el idioma que desean, en cualquier lugar, en cualquier momento. Todo desde la facilidad y rapidez de un clic, desde la comodidad de tu casa entrando en cualquier PC o teléfono inteligente que tenga acceso a internet.
+**Ventajas:**
+* Método virtual
+Entrar al sistema y educarse, aprendiendo el idioma que desean, en cualquier lugar, en cualquier momento. 
 
-Sistema gratuito
+* Sistema gratuito*
 Es cierto que no todo el sistema de aprendizaje de duolingo es gratuito, ya que hay herramientas y acceso a cursos de aprendizaje, solo con métodos de pago. Es también cierto que en su mayoría es un programa gratuito, con el que podrás disfrutar en cualquier momento de su método de aprendizaje de idiomas.
 
-Contenido simple
+* Contenido simple
 Casi todas las personas que han probado aprender cualquier idioma utilizando la aplicación de duolingo, concuerdan en que su método es muy simple y sencillo. Utiliza métodos de selección simple, rellenar frases, y terminar oraciones por fraseo con audio. De esta forma también practicas la acentuación del idioma.
 
-Desventajas:
-Sistema de traducción
+**Desventajas:**
+* Sistema de traducción
 Este método al igual que los otros sistemas de aprendizaje es bastante repetitivo y puede generar cansancio entre los clientes y usuarios. Cuando dispones aprender un idioma desde cero, en el cual no posees ningún conocimiento es bastante molesto tener que traducir todo lo que se te coloca en la pantalla.
 
-Método generalizado
+* Método generalizado
 Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de aprendizaje de los usuarios. Todo el sistema es lineal, genérico y repetitivo.
 
-Memrise:
+### Memrise:
 
-Ventajas:
-Tiene una gran cantidad de vocabulario útil
-La app tiene literalmente miles de palabras útiles con su pronunciación para que puedas aprender. Muchas de estas frases son colocaciones que harán que tu inglés se escuche mucho más natural.
+**Ventajas:**
+* Tiene una gran cantidad de vocabulario útil
+* La app tiene literalmente miles de palabras útiles con su pronunciación para que puedas aprender. 
+* Muchas de estas frases son colocaciones que harán que tu inglés se escuche mucho más natural.
 
-Tiene práctica de pronunciación
-Puedes utilizar la app para mejorar tu pronunciación al momento. El software de la app es capaz de reconocer como pronuncias cada palabra para evaluar si lo estás haciendo bien o si debes mejorar.
+**Tiene práctica de pronunciación**
+* Puedes utilizar la app para mejorar tu pronunciación al momento. 
+* El software de la app es capaz de reconocer como pronuncias cada palabra para evaluar si lo estás haciendo bien o si debes mejorar.
 
-La versión gratuita ofrece mucho
-La versión gratuita de Memrise es excelente. A diferencia de otras apps que también tienen membresía paga, Memrise te ofrece suficiente material para lograr su propósito sin que tengas que gastar un centavo. Aún si quieres pagar la membresía premium, el precio es bastante accesible.
+**La versión gratuita ofrece mucho**
+* La versión gratuita de Memrise es excelente. A diferencia de otras apps que también tienen membresía paga, Memrise te ofrece suficiente material para lograr su propósito sin que tengas que gastar un centavo. 
+* Aún si quieres pagar la membresía premium, el precio es bastante accesible.
 
-Desventajas:
-No provee suficiente contexto
-A pesar que la app ofrece mucho vocabulario nuevo, la mayoría de las veces éste no está acompañado de un contexto adecuado para que el aprender dicho vocabulario sea memorable.
+**Desventajas:**
+* No provee suficiente contexto
+* A pesar que la app ofrece mucho vocabulario nuevo, la mayoría de las veces éste no está acompañado de un contexto adecuado para que el aprender dicho vocabulario sea memorable.
 
-Se basa en repetición
-En la misma línea del punto anterior, el vocabulario se basa más en memorizar una traducción en vez de utilizarlo en situaciones de la vida real. Esto no es beneficioso para el aprendizaje ya que el cerebro memoriza nuevo vocabulario cuando se encuentra en el contexto adecuado mucho más fácilmente que repitiendo la traducción del mismo.
+**Se basa en repetición**
+* En la misma línea del punto anterior, el vocabulario se basa más en memorizar una traducción en vez de utilizarlo en situaciones de la vida real. Esto no es beneficioso para el aprendizaje ya que el cerebro memoriza nuevo vocabulario cuando se encuentra en el contexto adecuado mucho más fácilmente que repitiendo la traducción del mismo.
 
-Hellotalk:
+### Hellotalk:
 
-Ventajas:
-Es gratuita, tiene poderosas herramientas para aprender idiomas, es muy original, tiene el concepto de aprender de una manera divertida, permite conocer gente de otros lugares y culturas
+**Ventajas:**
+* Es gratuita, tiene poderosas herramientas para aprender idiomas.
+* Es muy original, tiene el concepto de aprender de una manera divertida.
+* Permite conocer gente de otros lugares y culturas.
 
-Desventajas: 
-Para conseguir un buen nivel de idioma se requiere de métodos complementarios a parte del uso de esta herramienta.
-La app no comprende toda la normativa de la lengua.
-Algunas funciones premium no son tan relevantes a la hora de aprender un nuevo idioma.
+**Desventajas: **
+* Para conseguir un buen nivel de idioma se requiere de métodos complementarios a parte del uso de esta herramienta.
+* La app no comprende toda la normativa de la lengua.
+* Algunas funciones premium no son tan relevantes a la hora de aprender un nuevo idioma.
 
 OFFLINE:
 
