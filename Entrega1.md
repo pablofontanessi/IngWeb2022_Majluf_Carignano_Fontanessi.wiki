@@ -1,6 +1,6 @@
 # 1) Justificacion:
 
-Se trata de un sitio web enfocado en el aprendizaje de Inglés. Donde va a haber secciones en las que los docentes dejen material para que los alumnos puedan practicar, otra con audios para ejercitar la escucha, otra para practicar la pronunciación, otra con vocabulario, etc. En el sitio, habría un chat donde los alumnos de la academia pueden mantener conversaciones en Inglés o simplemente hablar de lo que sea.
+Se trata de un sitio web enfocado en el aprendizaje de Inglés. Donde va a haber secciones en las que los docentes dejen material para que los alumnos puedan practicar, otra con audios para ejercitar la escucha, otra para practicar la pronunciación, otra con vocabulario, etc. 
 Se espera que la gente interesada en aprender la lengua inglesa nos elija frente a otras aplicaciones, la motivación que tenemos es que cada vez más se necesita saber inglés y creemos que es un buen momento para facilitar este tipo de aprendizaje.
 
 # 2) Alternativas app/webs: 
