@@ -31,6 +31,7 @@ Negativo:
 ## Feedback grupo 7:
 **Positivo:** 
 * El contenido publicado es fácil de consumir
+
 **Negativo:** 
 * Podría haberse agregado algun boton para ordenar por fecha de publicación
 
