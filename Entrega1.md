@@ -8,13 +8,16 @@ Se espera que la gente interesada en aprender la lengua inglesa nos elija frente
 ### Duolingo: 
 
 **Ventajas:**
-* Método virtual
+* Método virtual:
+
 Entrar al sistema y educarse, aprendiendo el idioma que desean, en cualquier lugar, en cualquier momento. 
 
-* Sistema gratuito*
+* Sistema gratuito
+
 Es cierto que no todo el sistema de aprendizaje de duolingo es gratuito, ya que hay herramientas y acceso a cursos de aprendizaje, solo con métodos de pago. Es también cierto que en su mayoría es un programa gratuito, con el que podrás disfrutar en cualquier momento de su método de aprendizaje de idiomas.
 
 * Contenido simple
+
 Casi todas las personas que han probado aprender cualquier idioma utilizando la aplicación de duolingo, concuerdan en que su método es muy simple y sencillo. Utiliza métodos de selección simple, rellenar frases, y terminar oraciones por fraseo con audio. De esta forma también practicas la acentuación del idioma.
 
 **Desventajas:**
