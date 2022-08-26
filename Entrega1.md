@@ -105,13 +105,13 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 
 ## Escenario 1:
 
-* Una profesora de inglés necesita nuevos ejercicios para sus alumnos, entra en nuestro sitio y en la sección de “ejercicios libres”  encontrará ejercicios varios de distintos temas. 
+* Una profesora de inglés necesita nuevos ejercicios para sus alumnos, entra en nuestro sitio y en la sección de “ejercicios”  encontrará ejercicios varios de distintos temas listados en items y por temas. 
 
 ## Escenario 2: 
 
-* Una persona interesada en aprender inglés no sabe cómo mejorar su pronunciación y fluidez. Entrando en nuestro sitio verá una sección de “speaking” en la cual se dan tips de manera audiovisual de cómo se deben pronunciar ciertas palabras y diferenciar fonemas. 
+* Una persona interesada en aprender inglés no sabe cómo mejorar su pronunciación y fluidez. Entrando en nuestro sitio verá una sección de “speaking” en la cual se listan tips en items. Estos items pueden ser un texto de teoria o un audio de cómo se deben pronunciar ciertas palabras y diferenciar fonemas. 
 
 ## Escenario 3: 
 
-* Una profesora de inglés busca dar nuevos cursos para tener más ingresos. En nuestra página encontrará una sección llamada “Dar clases” donde se puede registrar para que pueda enseñar a través de la página. 
+* Una profesora de inglés busca dar nuevos cursos para tener más ingresos. En nuestra página encontrará una sección llamada “Dar clases” donde se puede registrar para que aparezcan sus datos en otra pestaña llamada "profesores para clases". Esa pestaña tiene como objetivo mostrar profesores que ofrecen clases virtuales. 
 
