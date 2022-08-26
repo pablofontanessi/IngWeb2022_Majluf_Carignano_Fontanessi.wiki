@@ -1,6 +1,6 @@
 # 1- Repositorio: 
 * **URL:** https://github.com/pablofontanessi/IngWeb2022_Majluf_Carignano_Fontanessi.git
-* **Integrantes:**Carignano Juan, Fontanessi Pablo, Majluf Gabriel
+* **Integrantes:** Carignano Juan, Fontanessi Pablo, Majluf Gabriel
 
 # 2- Idea:
 Realización de un sitio web enfocado en una academia de Inglés. Donde haya varias secciones, una donde los docentes dejen material para practicar con diferentes ejercicios, otra con audios para ejercitar la escucha, otra para practicar la pronunciación, otra con vocabulario, etc.
