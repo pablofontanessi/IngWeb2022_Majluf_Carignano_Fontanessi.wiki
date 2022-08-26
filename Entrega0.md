@@ -24,6 +24,7 @@ Negativo:
 ## Feedback grupo 6:
 **Positivo:** 
 * Página muy fácil de utilizar que cumple con lo necesario
+
 **Negativo:** 
 * Todo el sitio con colores muy similares
 
@@ -34,8 +35,9 @@ Negativo:
 * Podría haberse agregado algun boton para ordenar por fecha de publicación
 
 ### Ranking: 
-1- Grupo 6
-2- Grupo 7
+1. Grupo 6
+
+1. Grupo 7
 
 
 
