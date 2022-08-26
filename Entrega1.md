@@ -39,8 +39,7 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 **Desventajas:**
 * No provee suficiente contexto
 * A pesar que la app ofrece mucho vocabulario nuevo, la mayoría de las veces éste no está acompañado de un contexto adecuado para que el aprender dicho vocabulario sea memorable.
-
-*Se basa en repetición Esto no es beneficioso para el aprendizaje ya que el cerebro memoriza nuevo vocabulario cuando se encuentra en el contexto adecuado mucho más fácilmente que repitiendo la traducción del mismo.*
+*Se basa en repetición Esto no es beneficioso para el aprendizaje ya que el cerebro memoriza nuevo vocabulario cuando se encuentra en el contexto adecuado mucho más fácilmente que repitiendo la traducción del mismo.
 
 ### Hellotalk:
 
@@ -56,27 +55,50 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 
 ## OFFLINE:
 
-(AGREGAR METODOS OFFLINE TRADICIONALES: LIBROS, ETC)
+### Libros:
+
+**Ventajas:**
+* Es gratuito si se consigue en internet
+* Estas acostumbrado a usar libros si estas en la facultad/secundaria por lo que no es tan dificultoso.
+* Es tradicional
+
+**Desventajas:**
+* Necesidad de tener el habito para ir leyendolo
+* Las nuevas generaciones no estan tan amigadas con los libros
+* A veces para conseguir un libro hay que piratearlo.  
+
+### Academias:
+
+**Ventajas:**
+* Posiblidad de tener una persona que te explique los temas las veces que sea necesario.
+* En ciertos casos, obtenes un diploma
+* Es tradicional,la gente no desconfia de que hayas aprendido ingles en cierta academia porque es un lugar tangible.
+
+**Desventajas:**
+* Necesidad de tener que transladarse hasta la academia (en muchos casos)
+* Suelen ser caras.
+* No te permiten ajustar tu horario a tu conveniencia.  
 
 
 # 3) Clases de usuarios:
 
 * Persona interesada en aprender inglés de manera remota.
 * Profesor de inglés interesado en enseñar, postularse para presentar clases, ver nuevos ejercicios que le puedan ayudar en sus clases y obtener nuevos cursos para tener nuevos ingresos.
+* Admin de la pagina, el cual se va a encargar de asignar los grupos de usuarios a cada uno. 
 
 ## Perfil de usuarios:
 
 ### Profesora de inglés:
 
-* Karen, 25 años, Trabaja como maestra en un secundario, generalmente tiene problemas para encontrar ejercicios más didácticos para enseñar en sus clases. Le encanta seguir mejorando su vocabulario e inglés. Le gustaría en su tiempo libre seguir enseñando inglés.
+* Karen, 25 años, Trabaja como maestra en un secundario, generalmente tiene problemas para encontrar ejercicios más didácticos para enseñar en sus clases. Le encanta seguir mejorando su vocabulario e inglés. Le gustaría en su tiempo libre seguir enseñando inglés. Conocimiento tecnico basico (en uso de apps, celulares, manejarse dentro de internet). Mayormente usa una pc para acceder al sitio.
 
 ### Estudiante de primaria:
 
-* Ignacio, 9 años, Le gustan los juegos online, por lo que no le molesta estar frente a la PC para aprender cosas nuevas. Necesita ejercicios de apoyo para poder aprobar inglés en su escuela. En su tiempo libre le gusta escuchar canciones en inglés.
+* Ignacio, 9 años, Le gustan los juegos online, por lo que no le molesta estar frente a la PC para aprender cosas nuevas. Necesita ejercicios de apoyo para poder aprobar inglés en su escuela. En su tiempo libre le gusta escuchar canciones en inglés. Conocimiento tecnico casi nulo (uso de apps, celulares,  manejarse dentro de internet). Mayormente usa una pc para acceder al sitio.
 
 ### Trabaja en IT:
 
-* Miranda, 29 años, Trabaja en recursos humanos para una empresa internacional, por lo que el inglés es el idioma que necesita desarrollar como segunda lengua. No cuenta con demasiado tiempo libre, cuando los tiene, prefiere salir de la PC. 
+* Miranda, 29 años, Trabaja en recursos humanos para una empresa internacional, por lo que el inglés es el idioma que necesita desarrollar como segunda lengua. No cuenta con demasiado tiempo libre, cuando los tiene, prefiere salir de la PC. Conocimiento tecnico basico-medio (uso de apps, celulares,  manejarse dentro de internet). Mayormente usa una pc para acceder al sitio.
 
 
 # 4) Escenarios de uso
