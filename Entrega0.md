@@ -25,6 +25,7 @@ Negativo:
 ## Feedback grupo 5:
 **Positivo:**
 * Intuitivo, no cuesta realizar lo que quiero hacer
+
 **Negativo:**
 * No cargan las imagenes y me deja registrar.
 
