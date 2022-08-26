@@ -10,22 +10,28 @@ En el sitio, habría un chat donde los alumnos de la academia pueden mantener co
 # 3- Revisión previa:
 
 ## Feedback grupo 3:
-Positivo: -
-Negativo: -
-Inconveniente: no pudimos probar la web sin tener cuenta creada
+Positivo:
+
+Negativo:
+* Inconveniente: no pudimos probar la web sin tener cuenta creada
 
 ## Feedback grupo 5:
-Positivo:
-Negativo:
-Inconveniente: no ingresa el link
+**Positivo:**
+
+**Negativo:**
+* Inconveniente: no ingresa el link
 
 ## Feedback grupo 6:
-Positivo: página muy fácil de utilizar que cumple con lo necesario
-Negativo: todo el sitio con colores muy similares
+**Positivo:** 
+* Página muy fácil de utilizar que cumple con lo necesario
+**Negativo:** 
+* Todo el sitio con colores muy similares
 
 ## Feedback grupo 7:
-Positivo: el contenido publicado es fácil de consumir
-Negativo: podría haberse agregado algun boton para ordenar por fecha de publicación
+**Positivo:** 
+* El contenido publicado es fácil de consumir
+**Negativo:** 
+* Podría haberse agregado algun boton para ordenar por fecha de publicación
 
 ### Ranking: 
 1- Grupo 6
