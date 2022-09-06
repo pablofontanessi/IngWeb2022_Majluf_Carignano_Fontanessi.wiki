@@ -14,4 +14,4 @@
 # Comentarios:
 
 Los diagramas de la presente entrega estaban en el repositorio no en la wiki (mal por nuestra parte), los dejamos en esta pagina de "Entrega2".
-Por otro lado, hicimos cambios en el flujo de paginas/usuarios y el diagrama quedó desactualizado en esta entrega ya que es como lo teniamos para ese momento. Ya fue actualizado en la pagina Entrega3 con las funcionalidades pedidas en la misma.
+Por otro lado, hicimos cambios en el flujo de paginas/usuarios y el diagrama quedó desactualizado en esta entrega ya que es como lo teniamos para ese momento. Ya fue actualizado en la pagina "Entrega3" con las funcionalidades pedidas en la misma.
