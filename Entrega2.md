@@ -9,3 +9,9 @@
 ## Flujo de páginas de registración y activación de usuarios:
 
 ![image](https://user-images.githubusercontent.com/65318250/188749596-72682d66-d480-44a4-99e1-fd19244838a3.png)
+
+
+# Comentarios:
+
+Los diagramas de la presente entrega estaban en el repositorio no en la wiki (mal por nuestra parte), los dejamos en esta pagina de "Entrega2".
+Por otro lado, hicimos cambios en el flujo de paginas/usuarios y el diagrama quedó desactualizado en esta entrega ya que es como lo teniamos para ese momento. Ya fue actualizado en la pagina Entrega3 con las funcionalidades pedidas en la misma.
