@@ -1,3 +1,4 @@
 ## DIAGRAMA FLUJO DE ESTADOS
 
-![image](https://user-images.githubusercontent.com/65318250/188755318-2f37d9e6-5ae6-44f9-8748-739581f6a029.png)
+![image](https://user-images.githubusercontent.com/65318250/188755504-53437a22-c451-4004-bbea-dabab51f77cf.png)
+
