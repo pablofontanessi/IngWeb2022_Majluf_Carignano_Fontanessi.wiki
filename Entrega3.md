@@ -1,3 +1,14 @@
+## DIAGRAMA DE MODELO DE DATOS
+
+* Django:
+
+![image](https://user-images.githubusercontent.com/65318250/188783302-99b83607-26a8-4024-9603-ef91ec3b51f2.png)
+
+* EnglishWebApp:
+
+![image](https://user-images.githubusercontent.com/65318250/188783514-c8f2f626-55cc-403e-bc4c-cb98887a6892.png)
+
+
 ## DIAGRAMA FLUJO DE ESTADOS
 
 ![image](https://user-images.githubusercontent.com/65318250/188755504-53437a22-c451-4004-bbea-dabab51f77cf.png)
