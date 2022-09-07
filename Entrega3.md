@@ -8,6 +8,9 @@
 
 ![image](https://user-images.githubusercontent.com/65318250/188783514-c8f2f626-55cc-403e-bc4c-cb98887a6892.png)
 
+### Aclaración:
+
+Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si lo haciamos en uno, se veia mal. Por otro lado, las cosas de nuestro modelo, es decir, de la EnglishWebApp, estaban "desconectadas" de lo que es el modelado de las cosas que nos provee django. Cabe aclarar que el modelo es uno solo por mas que lo hayamos separado.
 
 ## DIAGRAMA FLUJO DE ESTADOS
 
