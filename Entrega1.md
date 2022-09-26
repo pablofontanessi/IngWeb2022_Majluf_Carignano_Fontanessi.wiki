@@ -70,7 +70,7 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 ### Academias:
 
 **Ventajas:**
-* Posiblidad de tener una persona que te explique los temas las veces que sea necesario.
+* Posiblidad de tener una persona que te explique los temas las veces que sea necesario de manera presencial.
 * En ciertos casos, obtenes un diploma
 * Es tradicional,la gente no desconfia de que hayas aprendido ingles en cierta academia porque es un lugar tangible.
 
@@ -79,6 +79,16 @@ Otra de sus grandes fallas es que no personaliza la experiencia ni el nivel de a
 * Suelen ser caras.
 * No te permiten ajustar tu horario a tu conveniencia.  
 
+### Materia escolar:
+
+**Ventajas:**
+* Posiblidad de tener una persona que te explique los temas las veces que sea necesario de manera presencial.
+* Es tradicional,la gente no desconfia de que hayas aprendido ingles en la escuela.
+
+**Desventajas:**
+* Necesidad de tener que transladarse hasta la escuela.
+* Depende demasiado del tipo de escuela el nivel con el que terminas el curso. Desde nuestra experiencia y de cercanos, de una escuela publica podes salir sin aprender ingles.
+  
 
 # 3) Clases de usuarios:
 
