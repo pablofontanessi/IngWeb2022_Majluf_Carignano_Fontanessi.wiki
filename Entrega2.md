@@ -8,7 +8,8 @@
 
 ## Flujo de estados de usuarios:
 
-![image](https://user-images.githubusercontent.com/65318250/188749596-72682d66-d480-44a4-99e1-fd19244838a3.png)
+![image](https://user-images.githubusercontent.com/65318250/192635807-5dea6237-4325-403e-ba03-1c1ade64d3d8.png)
+
 
 
 # Comentarios:
