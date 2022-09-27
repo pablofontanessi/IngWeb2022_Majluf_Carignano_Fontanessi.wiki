@@ -4,7 +4,8 @@
 
 ## Flujo de páginas de registración y activación de usuarios:
 
-![image](https://user-images.githubusercontent.com/65318250/188749407-c19ee8a0-e90e-4c3f-b85e-c016826e8fcc.png)
+![image](https://user-images.githubusercontent.com/65318250/192639555-bcf6fd83-6f20-4fdb-9371-ac3efe309d6a.png)
+
 
 ## Flujo de estados de usuarios:
 
@@ -15,4 +16,4 @@
 # Comentarios:
 
 Los diagramas de la presente entrega estaban en el repositorio no en la wiki (mal por nuestra parte), los dejamos en esta pagina de "Entrega2".
-Por otro lado, hicimos cambios en el flujo de paginas/usuarios y el diagrama quedó desactualizado en esta entrega ya que es como lo teniamos para ese momento. Ya fue actualizado en la pagina "Entrega3" con las funcionalidades pedidas en la misma.
+Por otro lado, hicimos cambios en el flujo de registracion y activacion de usuarios y el diagrama quedó desactualizado en esta entrega ya que es como lo teniamos para ese momento. Ya fue actualizado en la pagina "Entrega3" con las funcionalidades pedidas en la misma.
