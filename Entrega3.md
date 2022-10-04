@@ -28,4 +28,5 @@ Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si l
 
 ### Explicación:
 
-Al estar logueado tocando en nuestro nombre de usuario en la parte superior derecha, podemos ir a las opciones que se ven en la imagen. Por el momento las unicas pestañas con funcionalidad son las de "Writing" (Posee ejercicios precargados de Gramatica y Vocabulario) y las de "Create Excercises" (Al crear un ejercicio nos lleva al homelogin), esta última permite la carga de archivos media.
+Sin estar logueados, los usuarios comunes pueden ver previsualizaciones de los profesores que participan en la pagina. Para poder hablar o saber mas de ellos, deben loguearse.
+Al estar logueado tocando en activities, podemos ir a las opciones que se ven en la imagen. Por el momento las unicas pestañas con funcionalidad son las de "Writing" (Posee ejercicios precargados de Gramatica y Vocabulario) y las de "Create Excercises" que solo la ven los usuarios profesores pertenecientes al staff, incorporados por los admin, los usuarios comunes no pueden crear ejercicios, solo verlos y resolverlos (Al crear un ejercicio nos lleva al homelogin), Create excercise permite la carga de archivos media.
