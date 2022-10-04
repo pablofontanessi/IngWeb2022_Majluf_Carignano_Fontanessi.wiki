@@ -12,7 +12,9 @@
 
 Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si lo haciamos en uno, se veia mal. Por otro lado, las cosas de nuestro modelo, es decir, de la EnglishWebApp, estaban "desconectadas" de lo que es el modelado de las cosas que nos provee django. Cabe aclarar que el modelo es uno solo por mas que lo hayamos separado.
 
-## DIAGRAMA FLUJO DE ESTADO DE USUARIO
+## DIAGRAMA FLUJO DE ESTADOS DE USUARIO
+
+![imagen](https://user-images.githubusercontent.com/65318250/193725874-e8a7b4e5-c446-4194-8272-dc45f12e72cd.png)
 
 
 
