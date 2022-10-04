@@ -4,7 +4,7 @@
 
 ## Flujo de páginas de registración y activación de usuarios:
 
-![image](https://user-images.githubusercontent.com/65318250/192639555-bcf6fd83-6f20-4fdb-9371-ac3efe309d6a.png)
+/home/gabi/Imágenes/Capturas de pantalla/Flujo Register.png
 
 
 ## Flujo de estados de usuarios:
