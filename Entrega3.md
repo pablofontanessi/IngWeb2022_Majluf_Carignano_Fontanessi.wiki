@@ -23,7 +23,7 @@ Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si l
 
 ## DIAGRAMA FLUJO DE PAGINAS
 
-![image](https://user-images.githubusercontent.com/65318250/188755504-53437a22-c451-4004-bbea-dabab51f77cf.png)
+![imagen](https://user-images.githubusercontent.com/65318250/193728951-bd0c8db0-9ebf-4ff1-a64e-24a809223077.png)
 
 
 ### Explicación:
