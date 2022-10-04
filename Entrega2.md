@@ -4,7 +4,7 @@
 
 ## Flujo de páginas de registración y activación de usuarios:
 
-/home/gabi/Imágenes/Capturas de pantalla/Flujo Register.png
+[/home/gabi/Imágenes/Capturas de pantalla/Flujo Register.png](file:///home/gabi/Im%C3%A1genes/Capturas%20de%20pantalla/Flujo%20Register.png)
 
 
 ## Flujo de estados de usuarios:
