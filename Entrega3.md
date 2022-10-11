@@ -18,15 +18,22 @@ Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si l
 
 ## DIAGRAMA FLUJO DE ESTADOS DE EJERCICIOS A CREAR
 
-![imagen](https://user-images.githubusercontent.com/65318250/193726729-a8495738-f751-45bf-ae6f-3cd5c9e0afb3.png)
+![imagen](https://user-images.githubusercontent.com/65318250/194977040-ba600485-19fc-4095-aa13-6eb66c3788dc.png)
 
 
-## DIAGRAMA FLUJO DE PAGINAS
+## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS NO PROFESORES
 
 ![imagen](https://user-images.githubusercontent.com/65318250/193728951-bd0c8db0-9ebf-4ff1-a64e-24a809223077.png)
+
+## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS PROFESORES - CREACION EJERCICIOS
+
+![imagen](https://user-images.githubusercontent.com/65318250/194981005-c69a3b70-704b-40f4-8c8d-a6b6fbb395b4.png)
+
 
 
 ### Explicación:
 
 Sin estar logueados, los usuarios comunes pueden ver previsualizaciones de los profesores que participan en la pagina. Para poder hablar o saber mas de ellos, deben loguearse.
-Al estar logueado tocando en activities, podemos ir a las opciones que se ven en la imagen. Por el momento las unicas pestañas con funcionalidad son las de "Writing" (Posee ejercicios precargados de Gramatica y Vocabulario) y las de "Create Excercises" que solo la ven los usuarios profesores pertenecientes al staff, incorporados por los admin, los usuarios comunes no pueden crear ejercicios, solo verlos y resolverlos (Al crear un ejercicio nos lleva al homelogin), Create excercise permite la carga de archivos media.
+Al estar logueado tocando en activities, podemos ir a las opciones que se ven en la imagen. Falta un apartado "Create Excercises" que solo la ven los usuarios profesores pertenecientes al staff, incorporados por los admin, los usuarios comunes no pueden crear ejercicios, solo verlos y resolverlos (Al crear un ejercicio nos lleva al homelogin), Create excercise permite la carga de archivos media.
+El usuario profesor puede ver todas las opciones de activities, solamente que incluye al final la creacion de ejercicios por categoria o multiple opcion como adicional.
+
