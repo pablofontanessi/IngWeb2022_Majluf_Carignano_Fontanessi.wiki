@@ -16,14 +16,14 @@ Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si l
 
 ![imagen](https://user-images.githubusercontent.com/65318250/193725874-e8a7b4e5-c446-4194-8272-dc45f12e72cd.png)
 
-## DIAGRAMA FLUJO DE ESTADOS DE EJERCICIOS A CREAR
+## DIAGRAMA FLUJO DE ESTADOS DE EJERCICIOS A CREAR (Contenido del sitio)
 
 ![imagen](https://user-images.githubusercontent.com/65318250/194977040-ba600485-19fc-4095-aa13-6eb66c3788dc.png)
 
 
 ## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS NO PROFESORES
 
-![imagen](https://user-images.githubusercontent.com/65318250/193728951-bd0c8db0-9ebf-4ff1-a64e-24a809223077.png)
+![imagen](https://user-images.githubusercontent.com/65318250/194981193-49c13b2c-9788-46a4-b246-d1e1e4213c73.png)
 
 ## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS PROFESORES - CREACION EJERCICIOS
 
