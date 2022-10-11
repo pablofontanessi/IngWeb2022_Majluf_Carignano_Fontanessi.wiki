@@ -18,7 +18,7 @@ Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si l
 
 ## DIAGRAMA FLUJO DE ESTADOS DE EJERCICIOS A CREAR (Contenido del sitio)
 
-![imagen](https://user-images.githubusercontent.com/65318250/194977040-ba600485-19fc-4095-aa13-6eb66c3788dc.png)
+![imagen](https://user-images.githubusercontent.com/65318250/194981535-46a98a5c-0d19-421e-8658-79683132f796.png)
 
 
 ## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS NO PROFESORES
