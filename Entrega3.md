@@ -22,11 +22,11 @@ Lo dejamos en dos partes primero porque no entraba el recorte de la imagen, si l
 
 ## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS NO PROFESORES
 
-![imagen](https://user-images.githubusercontent.com/65318250/194981193-49c13b2c-9788-46a4-b246-d1e1e4213c73.png)
+![FlujoPaginasEnglishWebSite(1)](https://user-images.githubusercontent.com/44381282/199091649-ee54b4e7-4e12-4d43-8a80-7abf8640b7df.jpg)
 
 ## DIAGRAMA FLUJO DE PAGINAS PARA USUARIOS PROFESORES - CREACION EJERCICIOS
 
-![imagen](https://user-images.githubusercontent.com/65318250/194981005-c69a3b70-704b-40f4-8c8d-a6b6fbb395b4.png)
+![image](https://user-images.githubusercontent.com/44381282/199089802-533acedd-5f18-4a61-9d52-5ccab7fcca63.png)
 
 
 
